@@ -54,17 +54,20 @@ Here are some of my contributions so far.
 ### [AI Edit Studio](https://github.com/laaielichter/Ai-edit-studio)
 
 - [#44](https://github.com/laaielichter/Ai-edit-studio/pull/44) Replaced hardcoded CLI argument handling with schema-driven validation, typed flags and automatically generated help.
-- [#36](https://github.com/laaielichter/Ai-edit-studio/pull/36) Improved MCP agent instructions and tool discoverability, with consistency tests to prevent documentation drift.
 - [#41](https://github.com/laaielichter/Ai-edit-studio/pull/41) Implemented reusable MP4 chapter generation, including boundary validation and regression tests.
+- [#42](https://github.com/laaielichter/Ai-edit-studio/pull/42) Updated automated tests.
 
 ### [Avenx](https://github.com/Avenx-JS/avenx-js)
 
 - [#1663](https://github.com/Avenx-JS/avenx-js/pull/1663) Added TypeScript declarations for runtime subpath exports and checks to verify the export contract.
-- [#1664](https://github.com/Avenx-JS/avenx-js/pull/1664) Integrated compiler snapshot verification into CI to detect unexpected compiler output changes.
 
 ### [Optimus UI](https://github.com/openng-org/optimus-ui)
 
 - [#2081](https://github.com/openng-org/optimus-ui/pull/2081) Fixed dynamic paginator translations and added regression coverage for runtime language changes.
+
+### [objectionary/news.eolang.org](https://github.com/objectionary/news.eolang.org)
+
+- [#112](https://github.com/objectionary/news.eolang.org/pull/112) Contributed a merged change.
 
 [View all my merged pull requests →](https://github.com/search?q=author%3ADaniLlano+is%3Apr+is%3Amerged&type=pullrequests)
 

@@ -1,0 +1,15 @@
+{
+  "featured": [
+    "laaielichter/ai-edit-studio#44",
+    "avenx-js/avenx-js#1663",
+    "openng-org/optimus-ui#2081"
+  ],
+  "descriptions": {
+    "laaielichter/ai-edit-studio#44": "Replaced hardcoded CLI argument handling with schema-driven validation, typed flags and automatically generated help.",
+    "laaielichter/ai-edit-studio#36": "Improved MCP agent instructions and tool discoverability, with consistency tests to prevent documentation drift.",
+    "laaielichter/ai-edit-studio#41": "Implemented reusable MP4 chapter generation, including boundary validation and regression tests.",
+    "avenx-js/avenx-js#1663": "Added TypeScript declarations for runtime subpath exports and checks to verify the export contract.",
+    "avenx-js/avenx-js#1664": "Integrated compiler snapshot verification into CI to detect unexpected compiler output changes.",
+    "openng-org/optimus-ui#2081": "Fixed dynamic paginator translations and added regression coverage for runtime language changes."
+  }
+}
